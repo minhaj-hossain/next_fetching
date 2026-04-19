@@ -1,0 +1,299 @@
+{
+    "Products": [
+        {
+            "id": 1,
+            "name": "TaskFly Pro Plus",
+            "category": "Productivity",
+            "developer": "Nexora Labs",
+            "platform": [
+                "Web",
+                "Android",
+                "iOS"
+            ],
+            "version": "3.4.1",
+            "release_date": "2024-11-12",
+            "price": "Free with Premium ($6/month)",
+            "rating": 4.7,
+            "downloads": "1M+",
+            "size": "48 MB",
+            "description": "TaskFlow Pro is a modern task and project management application designed for teams and individuals...",
+            "features": [
+                "Kanban Boards",
+                "Real-time Collaboration",
+                "Reminders",
+                "Cloud Sync",
+                "Analytics Dashboard"
+            ],
+            "tags": [
+                "tasks",
+                "teamwork",
+                "management"
+            ],
+            "website": "https://taskflowpro.app"
+        },
+        {
+            "id": 2,
+            "name": "MindScribe AI Vai",
+            "category": "AI Writing Assistant",
+            "developer": "CortexSoft",
+            "platform": [
+                "Web"
+            ],
+            "version": "2.1.0",
+            "release_date": "2025-01-05",
+            "price": "Subscription ($12/month)",
+            "rating": 4.8,
+            "downloads": "500K+",
+            "size": "N/A",
+            "description": "MindScribe AI helps users generate high-quality content using advanced AI models...",
+            "features": [
+                "Content Generation",
+                "Grammar Check",
+                "Tone Adjustments",
+                "Plagiarism Detection"
+            ],
+            "tags": [
+                "ai",
+                "writing",
+                "content"
+            ],
+            "website": "https://mindscribe.ai"
+        },
+        {
+            "id": 3,
+            "name": "FitTrack360",
+            "category": "Health & Fitness",
+            "developer": "WellnessWare",
+            "platform": [
+                "Android",
+                "iOS"
+            ],
+            "version": "5.0.2",
+            "release_date": "2023-09-18",
+            "price": "Free with Ads",
+            "rating": 4.5,
+            "downloads": "10M+",
+            "size": "72 MB",
+            "description": "FitTrack360 is a complete fitness tracking solution offering workout plans...",
+            "features": [
+                "Workout Plans",
+                "Calorie Tracker",
+                "Progress Charts",
+                "Wearable Sync"
+            ],
+            "tags": [
+                "fitness",
+                "health",
+                "tracker"
+            ],
+            "website": "https://fittrack360.com"
+        },
+        {
+            "id": 4,
+            "name": "BudgetWise",
+            "category": "Finance",
+            "developer": "Finovate Tech",
+            "platform": [
+                "Web",
+                "Android"
+            ],
+            "version": "1.9.3",
+            "release_date": "2024-06-22",
+            "price": "Free",
+            "rating": 4.6,
+            "downloads": "2M+",
+            "size": "35 MB",
+            "description": "BudgetWise helps users manage personal finances with smart expense tracking...",
+            "features": [
+                "Expense Tracker",
+                "Budget Planning",
+                "Reports",
+                "Bank Sync"
+            ],
+            "tags": [
+                "finance",
+                "budget",
+                "money"
+            ],
+            "website": "https://budgetwise.app"
+        },
+        {
+            "id": 5,
+            "name": "CodeMaster IDE",
+            "category": "Developer Tools",
+            "developer": "DevCore Systems",
+            "platform": [
+                "Windows",
+                "Mac",
+                "Linux"
+            ],
+            "version": "7.2.0",
+            "release_date": "2025-02-10",
+            "price": "$49 one-time",
+            "rating": 4.9,
+            "downloads": "300K+",
+            "size": "150 MB",
+            "description": "CodeMaster IDE is a lightweight yet powerful development environment...",
+            "features": [
+                "Syntax Highlighting",
+                "Debugger",
+                "Git Integration",
+                "Extensions Marketplace"
+            ],
+            "tags": [
+                "coding",
+                "ide",
+                "development"
+            ],
+            "website": "https://codemaster.dev"
+        },
+        {
+            "id": 6,
+            "name": "DesignHive",
+            "category": "Design Tools",
+            "developer": "PixelForge",
+            "platform": [
+                "Web"
+            ],
+            "version": "4.3.5",
+            "release_date": "2024-08-30",
+            "price": "Freemium",
+            "rating": 4.7,
+            "downloads": "800K+",
+            "size": "N/A",
+            "description": "DesignHive allows designers to collaborate on UI/UX projects in real time...",
+            "features": [
+                "Vector Editing",
+                "Prototyping",
+                "Team Collaboration",
+                "Asset Library"
+            ],
+            "tags": [
+                "design",
+                "uiux",
+                "prototype"
+            ],
+            "website": "https://designhive.io"
+        },
+        {
+            "id": 7,
+            "name": "LearnSphere",
+            "category": "Education",
+            "developer": "EduNova",
+            "platform": [
+                "Web",
+                "Android",
+                "iOS"
+            ],
+            "version": "6.1.4",
+            "release_date": "2023-12-01",
+            "price": "Subscription ($8/month)",
+            "rating": 4.6,
+            "downloads": "5M+",
+            "size": "60 MB",
+            "description": "LearnSphere provides interactive courses across programming, business, and design...",
+            "features": [
+                "Video Courses",
+                "Quizzes",
+                "Certificates",
+                "Offline Mode"
+            ],
+            "tags": [
+                "learning",
+                "courses",
+                "education"
+            ],
+            "website": "https://learnsphere.org"
+        },
+        {
+            "id": 8,
+            "name": "SecureVault",
+            "category": "Security",
+            "developer": "CyberNest",
+            "platform": [
+                "Windows",
+                "Mac",
+                "Android"
+            ],
+            "version": "2.8.9",
+            "release_date": "2024-10-14",
+            "price": "$5/month",
+            "rating": 4.8,
+            "downloads": "900K+",
+            "size": "55 MB",
+            "description": "SecureVault is a password manager and encrypted storage solution...",
+            "features": [
+                "Password Manager",
+                "Biometric Lock",
+                "Encrypted Storage",
+                "Auto-fill"
+            ],
+            "tags": [
+                "security",
+                "privacy",
+                "password"
+            ],
+            "website": "https://securevault.app"
+        },
+        {
+            "id": 9,
+            "name": "StreamLite",
+            "category": "Entertainment",
+            "developer": "MediaPulse",
+            "platform": [
+                "Web",
+                "Android",
+                "Smart TV"
+            ],
+            "version": "3.0.0",
+            "release_date": "2025-03-01",
+            "price": "Free with Ads / Premium $10",
+            "rating": 4.4,
+            "downloads": "15M+",
+            "size": "85 MB",
+            "description": "StreamLite offers movies, series, and live TV streaming with adaptive quality...",
+            "features": [
+                "HD Streaming",
+                "Offline Download",
+                "Subtitles",
+                "Watchlist"
+            ],
+            "tags": [
+                "movies",
+                "streaming",
+                "tv"
+            ],
+            "website": "https://streamlite.tv"
+        },
+        {
+            "id": 10,
+            "name": "NoteNest",
+            "category": "Note Taking",
+            "developer": "PaperTrail Inc.",
+            "platform": [
+                "Web",
+                "Android",
+                "iOS"
+            ],
+            "version": "1.5.7",
+            "release_date": "2024-04-09",
+            "price": "Free",
+            "rating": 4.6,
+            "downloads": "3M+",
+            "size": "40 MB",
+            "description": "NoteNest is a clean and intuitive note-taking application with markdown support...",
+            "features": [
+                "Markdown Notes",
+                "Folders",
+                "Search",
+                "Cloud Backup"
+            ],
+            "tags": [
+                "notes",
+                "writing",
+                "productivity"
+            ],
+            "website": "https://notenest.app"
+        }
+    ]
+}
